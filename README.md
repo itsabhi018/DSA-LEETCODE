@@ -333,4 +333,8 @@ The goal is to become consistent and strong in problem solving by solving *at le
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/itsabhi018/DSA-LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/itsabhi018/DSA-LEETCODE/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
